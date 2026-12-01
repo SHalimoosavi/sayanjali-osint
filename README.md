@@ -55,6 +55,12 @@ The platform enables investigators, security analysts, SOC teams, cybersecurity 
 
 ---
 
+## Responsible use
+
+This toolkit is for lawful, authorized research and security work. Use it only on data and systems you are permitted to assess, and follow applicable laws.
+
+---
+
 ## 🆕 What's New in v2.1 Sentinel Intelligence
 
 ### Phase 17 Additions
